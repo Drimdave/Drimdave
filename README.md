@@ -15,7 +15,7 @@ Based in Lagos, Nigeria. Open to relocating with visa sponsorship (UK, Europe an
 | **[DevFlow](https://github.com/Drimdave/devflow)** ([live](https://devflow-delta-ruby.vercel.app)) | You describe a workflow in plain English, an LLM returns a graph, and the engine runs it. Webhook and cron triggers, saved run history, an encrypted credentials vault, an SSRF-protected HTTP client. | Next.js 16, React Flow, Neon Postgres, Groq. 100 automated tests and a QA pass of about 150 probes against a real database. |
 | **[LendLoop](https://github.com/Drimdave/lendloop)** | A tool-lending board whose emails and overdue reminders run in n8n. Calls are signed with HMAC in both directions, retried, and written back idempotently. | Next.js 15, Clerk, Convex, n8n. 38 automated tests, CI, and a README section on what was and was not tested. |
 | **PC Anatomy review** (open source) | I cloned an open-source 3D site, confirmed its type check, lint, 64 tests and build, traced three.js into the main bundle and tested a fix. The maintainer applied it (PR #29), cutting the entry chunk from 340 KB to 192 KB gzipped. | [The review](https://github.com/Yoosseph/pc-anatomy/discussions/28) |
-| **Nucrox** (founding engineer, Oct 2024 to Mar 2026) | The only engineer. A credit ledger with Stripe webhooks that checks every AI request against the balance, a RAG pipeline with PDF ingestion, a voice interview simulator, and a Chrome extension agent published on the Chrome Web Store. | The code is private. Architecture notes: [nucrox-architecture](https://github.com/Drimdave/nucrox-architecture). |
+| **Nucrox** (founding engineer, Oct 2024 to Mar 2026) | The only engineer. A credit ledger with Stripe webhooks that charges users credits for the main AI features, a document pipeline that grounds prompts in each user's own files, a voice interview simulator, and a Chrome extension agent published on the Chrome Web Store. | The code is private. Architecture notes: [nucrox-architecture](https://github.com/Drimdave/nucrox-architecture). |
 
 ---
 
@@ -35,7 +35,7 @@ Based in Lagos, Nigeria. Open to relocating with visa sponsorship (UK, Europe an
 
 **Data and backend:** PostgreSQL, Neon, Supabase, Convex, Stripe webhooks, n8n
 
-**AI:** Claude Code, Cursor, Codex, Groq, Gemini, RAG, checking model output before use
+**AI:** Claude Code, Cursor, Codex, Groq, Gemini, checking model output before use
 
 **Testing and delivery:** Playwright, Cypress, Vitest, Jest, GitHub Actions, Jira
 
