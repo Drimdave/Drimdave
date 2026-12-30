@@ -8,12 +8,13 @@ As the sole engineer at [Nucrox](https://github.com/Drimdave/nucrox-architecture
 
 ## Try my work
 
-- **[DevFlow](https://devflow-delta-ruby.vercel.app/)** · Describe a workflow in plain English and inspect the graph it generates. [Source](https://github.com/Drimdave/devflow)
+- **DevFlow** · Turn plain English into an editable workflow. Run it and see which steps succeeded, retried, or took the recovery path. [Live demo](https://devflow-delta-ruby.vercel.app/) · [Case study](https://davidoyelade.netlify.app/work/devflow) · [Source](https://github.com/Drimdave/devflow)
 - **[Assertly](https://assertly.vercel.app/)** · Test a simulated banking app, report a bug and see which hidden defects you found. [Source](https://github.com/Drimdave/assertly)
 - **[Valet](https://valet-quote-service.vercel.app/)** · Try a quote calculator built for an AI agent. The agent handles the conversation. A TypeScript service calculates the price. [Source](https://github.com/Drimdave/valet-quote-service)
 
 ## Engineering notes
 
+- **How should a workflow recover when an HTTP request fails?** I added configurable retries for transient failures and separate success and error paths. In production, I verified that a successful request took only the success path and a failed webhook step took only the recovery path. [Engineering case study](https://github.com/Drimdave/devflow/blob/main/CASE_STUDY.md) · [Release CI](https://github.com/Drimdave/devflow/actions/runs/52688823384)
 - **[What happens when an AI agent can’t get a price?](https://github.com/Drimdave/valet-quote-service/blob/main/QA_REPORT.md#agent-checks-10-to-11-nov-2026)** I simulated a service outage and a 25-second delay. In both tests, the agent declined to quote a price.
 - **[How do you enforce a daily limit when two requests arrive together?](https://github.com/Drimdave/nucrox-architecture#2-how-it-works)** I moved the limit check and credit deduction into one Firestore transaction.
 
